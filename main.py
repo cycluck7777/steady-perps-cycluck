@@ -1,3 +1,4 @@
+# Copy PREDICTED.json into the output directory so the scorer can read it.
 import json, os, shutil
 src=os.path.join(os.path.dirname(__file__),'PREDICTED.json')
 out=os.environ.get('MAKEFUN_OUTPUT_DIR','/output')
